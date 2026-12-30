@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/", "destination": "https://sarawagh-portfolio.vercel.app/", "permanent": false },
+    { "source": "/index.html", "destination": "https://sarawagh-portfolio.vercel.app/", "permanent": false },
+    {
+      "source": "/resume/Sara_Wagh_Resume.pdf",
+      "destination": "https://sarawagh-portfolio.vercel.app/resume/Sara_Wagh_Resume.pdf",
+      "permanent": false
+    }
+  ]
+}
